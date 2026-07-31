@@ -71,6 +71,8 @@ function Run-Check {
     Require-Folder (Join-Path $RepoPath '.git') '.git'
     Require-File (Join-Path $RepoPath 'wrangler.jsonc') 'wrangler.jsonc'
     Require-File $IndexPath 'index.html'
+    Require-File (Join-Path $RepoPath 'research.html') 'research.html'
+    Require-File (Join-Path $RepoPath 'research.css') 'research.css'
     Require-File (Join-Path $RepoPath 'src\worker.js') 'src/worker.js'
     Require-Folder (Join-Path $RepoPath 'images') 'images'
 
@@ -82,10 +84,13 @@ function Run-Check {
     Invoke-Git status --short
 
     $index = Get-Content -Path $IndexPath -Raw
+    $research = Get-Content -Path (Join-Path $RepoPath 'research.html') -Raw
     $worker = Get-Content -Path (Join-Path $RepoPath 'src\worker.js') -Raw
     if (($index -notmatch 'formsubmit') -and ($index -notmatch 'formsubmit\.co')) { throw 'Missing FormSubmit marker.' }
     if ($index -notmatch 'pigtownsanctuary@gmail\.com') { throw 'Missing expected contact recipient.' }
     if ($index -notmatch '/images/' -or $index -notmatch 'people') { throw 'Missing expected image or people-section references.' }
+    if ($index -notmatch '/research\.html') { throw 'Missing History & Research navigation link.' }
+    if ($research -notmatch '527 Scott Street' -or $research -notmatch 'National Register' -or $research -notmatch 'Sanborn') { throw 'Research page is missing expected address or historic-source references.' }
     if (($worker -notmatch 'formsubmit\.co/ajax') -and ($worker -notmatch 'RESEND_API_KEY')) { throw 'Missing expected worker contact markers.' }
     $trackedImages = @(Invoke-Git ls-files -- 'images' | Where-Object { $_ -match '\.(jpg|jpeg|png|svg|webp)$' })
     if ($trackedImages.Count -lt 1) { throw 'No tracked images found in images/.' }
