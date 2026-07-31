@@ -1,13 +1,12 @@
 Pigtown Sanctuary Project
-Version: v2026.06.25-band-mba-people-review
-Updated: 2026-06-25 ET
+Version: v2026.07.31-history-research
+Updated: 2026-07-31 ET
 Confirm on review site:
-- Navigation includes People.
-- Page includes section id="people".
-- People section heading reads: The people behind the vision.
-- Pryce bio copy is present.
-- Jeremy bio copy mentions his band and music use.
-- Noah bio copy mentions his MBA and practical operations role.
+- Navigation includes History & Research.
+- /research.html loads with the correct 527 Scott Street address.
+- Historic Sanborn map and 1977 MHT photograph display.
+- Primary-document and archival links are present.
+- Existing People section and image references remain present.
 - Contact form behavior is unchanged.
 Check file: public/version.txt
 Live URL: /version.txt
