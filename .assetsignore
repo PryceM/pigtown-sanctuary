@@ -1,8 +1,9 @@
-.git
-.git/**
-.wrangler
-.wrangler/**
-.deploy-trigger
-dist
-dist/**
-wrangler.jsonc
+*
+!/*.html
+!/*.css
+!/*.svg
+!/*.jpg
+!/*.png
+!/images/
+!/images/**
+!/version.txt

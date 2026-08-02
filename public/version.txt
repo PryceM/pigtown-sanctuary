@@ -1,12 +1,3 @@
 Pigtown Sanctuary Project
-Version: v2026.07.31-history-research
-Updated: 2026-07-31 ET
-Confirm on review site:
-- Navigation includes History & Research.
-- /research.html loads with the correct 527 Scott Street address.
-- Historic Sanborn map and 1977 MHT photograph display.
-- Primary-document and archival links are present.
-- Existing People section and image references remain present.
-- Contact form behavior is unchanged.
-Check file: public/version.txt
-Live URL: /version.txt
+Version: v2026.08.02-public-copy
+Updated: August 2, 2026
