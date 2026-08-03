@@ -22,6 +22,7 @@ a:hover{text-decoration-thickness:2px}
 .word span{font-size:13px;letter-spacing:.32em;color:#b07839;text-transform:uppercase}
 .nav-links{display:flex;align-items:center;gap:24px;font:16px system-ui,-apple-system,Segoe UI,sans-serif}
 .nav-links a{color:var(--ink);text-decoration:none}
+.nav-links a[aria-current="page"]{color:var(--red);font-weight:700}
 .cta{background:var(--red);color:#fffaf0!important;padding:13px 20px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;font-size:13px}
 .research-hero{background:linear-gradient(110deg,rgba(43,16,11,.98),rgba(84,24,16,.94));color:#fff8ec;padding:76px 0 68px}
 .eyebrow{font:700 12px system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.34em;color:var(--gold);text-transform:uppercase;margin-bottom:13px}
