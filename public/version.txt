@@ -1,3 +1,3 @@
 Pigtown Sanctuary Project
-Version: v2026.08.03-photo-history
+Version: v2026.08.03-complete-photo-history
 Updated: August 3, 2026
